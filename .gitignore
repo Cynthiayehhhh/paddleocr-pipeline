@@ -1,0 +1,27 @@
+# 测试数据
+test_list/
+test_new_cleaned/
+test_chunks/
+test0707/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 报告产物
+check_reports/
+check_reports_batch/
+content/
+approved.json
+_chunk_summary.json
+chunk_summary.xlsx
+unified_report.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
